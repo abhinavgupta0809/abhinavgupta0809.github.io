@@ -374,6 +374,27 @@
           </div>
         </div>
         <ol class="rows">
+          <li class="row" id="releaselens">
+            <p class="row-when mono">Course project</p>
+            <div class="row-main">
+              <div class="row-top"><h3>ReleaseLens: will this release stop someone finishing a task?</h3><span class="tag">Paper and video</span></div>
+              <p>A testing tool for web releases. It runs the same task on the live version and the new one in a real browser, including keyboard-only use and 400% zoom, and decides pass or fail with fixed rules. An LLM only explains the recorded evidence, and a person makes the release call. A five-person team built it for CMU's Human-AI Interaction course. I proposed it and built most of the system and its evaluation with Claude Code.</p>
+              <p class="stat">Evaluation: <strong>24 of 24</strong> broken checks caught on releases we built. On 30 unseen releases, with labels locked before any run, it caught <strong>22 of 55</strong> and raised 21 false alarms.</p>
+              <p class="fine">Limits: AI agents wrote and labeled the unseen releases, and the three user sessions were small and formative. Course project.</p>
+              <p class="row-links"><a href="https://youtu.be/2r3FAqVN05c" target=_blank rel=noopener>Watch the walkthrough</a><a href="assets/releaselens-paper.pdf" target=_blank rel=noopener>Read the paper</a></p>
+            </div>
+            <a class="row-shot" href="https://youtu.be/2r3FAqVN05c" tabindex="-1" aria-hidden="true" target=_blank rel=noopener><img src="assets/releaselens.jpg" alt="" width="960" height="600" loading="lazy"></a>
+          </li>
+          <li class="row" id="co-x">
+            <p class="row-when mono">Capstone</p>
+            <div class="row-main">
+              <div class="row-top"><h3>Co-X: an AI that answers from what your team shares</h3><span class="tag">Demo video</span></div>
+              <p>A team knowledge assistant from my Tepper MSPM capstone. Each person's Home leads with their own numbers, and the AI answers from what people have shared with the team. In the demo, checkout breaks at a made-up company. From team files alone, Co-X can only guess why. Once people share their private pieces, it names the exact screen and who decided to ship it, and when one of them un-shares, the answer hides for everyone.</p>
+              <p class="fine">Limits: the company, Refoldly, and all its data are made up. Team project. I built an earlier prototype of the idea and made the demo video.</p>
+              <p class="row-links"><a href="assets/co-x-demo.mp4" target=_blank rel=noopener>Watch the demo (1:45)</a></p>
+            </div>
+            <a class="row-shot" href="assets/co-x-demo.mp4" tabindex="-1" aria-hidden="true" target=_blank rel=noopener><img src="assets/co-x.jpg" alt="" width="960" height="600" loading="lazy"></a>
+          </li>
           <li class="row" id="claude-marketplace">
             <p class="row-when mono">Thesis</p>
             <div class="row-main">
@@ -550,7 +571,7 @@
         <li><a href="https://github.com/abhinavgupta0809" target="_blank" rel="noopener">GitHub</a></li>
         <li><a href="tel:+14126571548">+1 412-657-1548</a></li>
       </ul>
-      <p class="mono">Last updated November 2026</p>
+      <p class="mono">Last updated December 2026</p>
     </div>
   </footer>
 
